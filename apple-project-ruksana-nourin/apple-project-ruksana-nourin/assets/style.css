@@ -1,0 +1,661 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/* ==== Header === */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(251, 249, 249, 0.8);
+    padding: 2px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==== hero ======== */
+.hero {
+    background-image: url(image/main-page/iphone.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 700px;
+    text-align: center;
+    padding: 10px 20px;
+    margin-bottom: 8px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.btn1 {
+    background-color: rgb(63, 114, 255);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn2 {
+    border: 1px solid rgb(63, 114, 255);
+    ;
+    color: rgb(63, 114, 255);
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+img {
+    width: 500px;
+    margin-top: 30px;
+}
+
+.ipad {
+     background-image: url(image/main-page/hero-ipadair.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 700px;
+    text-align: center;
+    padding: 10px 20px;
+    margin-bottom: 5px;
+
+}
+
+.ipad h1 {
+    font-size: 55px;
+}
+
+.ipad span {
+    color: rgb(26, 94, 240);
+    font-style: italic;
+}
+
+.ipad p {
+    font-size: 25px;
+    color: #3b3b3b;
+}
+
+.banner {
+    width: 100%;
+}
+.wrapper {
+  padding: 15px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.card {
+  flex: 1;
+  height: 420px;
+  border-radius: 20px;
+  text-align: center;
+  padding-top: 50px;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+/* Colors */
+.dark {
+  background-color: #000;
+  color: #fff;
+}
+
+.light {
+  background-color: #f5f5f7;
+  color: #111;
+}
+
+/* Background Images */
+.mac { background-image: url("image/main-page/macbook.png"); }
+.watch { background-image: url("image/main-page/watch.png"); }
+.band { background-image: url("image/main-page/band.png"); }
+.airpods { background-image: url("image/main-page/airpod-3.png"); }
+.trade { background-image: url("image/main-page/tradein.png"); }
+.cardbg { background-image: url("image/main-page/card.png"); }
+
+/* Text */
+.card h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.btns :nth-child(1) {
+  text-decoration: none;
+  background-color: #0071e3;
+  color: white;
+  border-radius: 25px;
+  padding: 3px 5px;
+  margin: 0 8px;
+  font-size: 14px;
+}
+.btns :nth-child(2){
+    border: 1px solid rgb(63, 114, 255);
+    ;
+    color: rgb(63, 114, 255);
+    padding: 3px 15px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+
+
+/* ============
+support  page
+===============
+ */
+.support-hero {
+    text-align: center;
+    padding: 10px 10px;
+}
+
+.logo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.support-hero h1 {
+    font-size: 60px;
+    margin: 20px 0 10px;
+}
+
+.support-hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.devices {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+/* 
+ ========
+ support section
+ ========
+  */
+
+.support-container {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+}
+
+/* Cards Layout */
+.cards-wrapper {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 60px;
+    padding: 50px;
+}
+
+.support-card {
+    background: var(--card-bg);
+    padding: 40px 20px;
+    border-radius: 18px;
+    flex: 1;
+    box-shadow: 0 0px 15px rgb(0, 0, 4,0.2 );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.support-card:hover {
+    transform: translateY(-5px);
+}
+
+.support-card a {
+    color: var(--text-blue);
+    text-decoration: none;
+    color: #007aff;
+    font-size: 16px;
+    line-height: 1.4;
+    margin-top: 20px;
+}
+
+.support-card a:hover {
+    text-decoration: underline;
+}
+
+/* Icon Styling */
+.icon-box {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.blue {
+    color: #007aff;
+}
+
+.green {
+    color: #34c759;
+}
+
+.red {
+    color: #de180d;
+}
+
+/* Search Section */
+.search-section h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1d1d1f;
+}
+
+.search-bar {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    font-size: 17px;
+    background-color: #fff;
+    outline: none;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #86868b;
+    font-size: 18px;
+}
+
+/* 
+=====
+entertainment
+=====
+ */
+ .entertainment {
+  padding: 40px 20px;
+}
+
+.entertainment h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* TOP ROW */
+.top-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.big-card {
+  flex: 1;
+  height: 420px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 25px;
+}
+
+.big-card button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+/* BOTTOM ROW */
+.bottom-row {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.small-card {
+  min-width: 220px;
+  height: 160px;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+/* Background Images */
+.hijack { background-image: url("image/main-page/hijack.png"); }
+.tehran { 
+    background-image: url("image/main-page/tehran.jpg");
+}
+.drama { background-image: url("image/main-page/drama.png"); }
+
+.hellokitty { background-image: url("image/main-page/hellokitty.jpg"); }
+.badbunny { background-image: url("image/main-page/badbunny.jpg"); }
+.arcade { background-image: url("image/main-page/arcade.jpg"); }
+.fitness2 { background-image: url("image/main-page/fitness.jpg"); }
+.music2 { background-image: url("image/main-page/music.jpg"); }
+
+/* ======
+apple support page
+========= */
+.applecare{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:80px 10%;
+  gap:60px;
+  background:#f5f5f7;
+}
+
+/* Left image */
+.left img{
+  width:420px;
+  max-width:100%;
+  border-bottom-right-radius: 10%;
+  border-top-right-radius: 10%;
+}
+
+/* Right text */
+.right{
+  max-width:500px;
+}
+
+.right h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.right p{
+  font-size:18px;
+  color:#555;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+.right a{
+  color:#0071e3;
+  text-decoration:none;
+  font-size:18px;
+}
+
+.right a:hover{
+  text-decoration:underline;
+}
+/* ========
+iphone-apple
+======= */
+/* iphone section */
+.iphone-section{
+    text-align: center;
+    padding: 60px 20px;
+}
+.iphone-section h1{
+    font-size: 70px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+.iphone-list{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+.item{
+    width: 110px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.item img{
+    width: 70px;
+    height: auto;
+
+}
+.item p{
+    margin-top: 10px;
+    font-size: 14px;
+}
+.item:hover{
+    transform: translateY(-5px);
+}
+/* line up section */
+.lineup {
+  background: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.lineup h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  color: #1d1d1f;
+}
+
+.phones {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.phone {
+  width: 250px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.phone img {
+  width: 100%;
+  border-radius: 10%;
+}
+
+.phone h3 {
+  margin-top: 20px;
+  margin-bottom: 0;
+  font-size: 22px;
+  color: #1d1d1f;
+}
+
+.phone p {
+  font-size: 14px;
+  color: #6e6e73;
+}
+
+.phone:hover {
+  transform: scale(1.05);
+}
+
+/* closerlook */
+.closer-look {
+  background: #f5f5f7;
+  padding: 9px 20px;
+  text-align: center;
+}
+
+.closer-look h2 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  color: #1d1d1f;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.card {
+  /* background: #fff; */
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.text {
+  padding: 20px;
+  text-align: left;
+}
+
+.text h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #1d1d1f;
+}
+
+.text p {
+  font-size: 14px;
+  color: #6e6e73;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* 
+==========
+footer
+==========
+ */
+ footer {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  font-size: 12px;
+  color: rgb(75, 75, 75);
+}
+
+.footer a {
+  color: rgb(75, 75, 75);
+  text-decoration: none;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Legal text */
+.legal p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #d2d2d7;
+  margin: 20px 0;
+}
+
+/* Links section */
+.links {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+}
+
+.column h4 {
+  font-size: 12px;
+  color: #1d1d1f;
+  margin: 15px 0 8px;
+}
+
+/* Bottom */
+.bottom p {
+  margin-bottom: 15px;
+}
+
+.bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.bottom-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
